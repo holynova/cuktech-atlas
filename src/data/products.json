@@ -1,0 +1,6857 @@
+[
+  {
+    "slug": "p01ct",
+    "name": "30号电能仓",
+    "tagline": "双向140W MAX闪充｜40000mAh超大容量｜多口300W MAX大功率",
+    "url": "https://cuktech.com.cn/products/p01ct.html",
+    "buyUrl": "https://item.jd.com/100050244690.html?pcdk=Lc9wnPRsl3cXNgw_Txx94hWWe9ogcNXq2pWQUf3E4JI=.M8AW.sbc1",
+    "img": "/images/products/5d4081a44f5d056ab73b03312c5225f4.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#8f8f8f",
+        "img": "/images/products/5d4081a44f5d056ab73b03312c5225f4.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "40000mAh",
+    "numberFamily": "30号家族",
+    "edition": "标准版",
+    "maxPowerW": 300,
+    "powerTier": "300W+ 桌面旗舰/储能",
+    "capacityMah": 40000,
+    "capacityWh": 145.2,
+    "capacityTier": "25000–40000mAh 巨无霸",
+    "boarding": "需航司报备登机 (100–160Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "大容量电能仓",
+    "protocols": [
+      "PD3.1",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*2",
+    "inputPower": "140W MAX",
+    "outputPower": "140W MAX",
+    "dimensions": "86.8*88.6*106.5mm",
+    "weight": "约1124g",
+    "weightG": 1124.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "40000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*2"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.1、PPS、小米澎湃秒充、 QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "140W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "140W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "86.8*88.6*106.5mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约1124g"
+      }
+    ],
+    "launchDate": "2023-04",
+    "launchYear": "2023年及更早",
+    "refPrice": 899,
+    "priceTier": "400元以上 顶配/桌面/储能"
+  },
+  {
+    "slug": "wpb100l",
+    "name": "CP12磁吸电能块「自带线」",
+    "tagline": "兼容MagSafe磁吸｜iPhone12-17全系通用｜22.5W MAX有线快充",
+    "url": "https://cuktech.com.cn/products/wpb100l.html",
+    "buyUrl": "https://item.jd.com/100144680556.html?pcdk=61RAUYcUblX2k6aDHiUjrzUsB-6bjGF90ii321Re3Bk=.M8AW.sbc1",
+    "img": "/images/products/dcc88f21cce5ee2b3f382ad8028289b4.webp",
+    "colors": [
+      {
+        "name": "银滩白",
+        "hex": "#e3e3e3",
+        "img": "/images/products/e7de46d0eb2b8eb6013fcca85b159ea0.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#4f4f4f",
+        "img": "/images/products/6973c7f281157e1344934e2a8e7c1a6f.webp"
+      },
+      {
+        "name": "沙滩粉",
+        "hex": "#ead6d4",
+        "img": "/images/products/5c89c89a0cdb1f49328497ec9291bb9e.webp"
+      },
+      {
+        "name": "沙漠金",
+        "hex": "#e1d5cb",
+        "img": "/images/products/2f0446b84785cf2183d84f9f43cc1b81.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 22.5,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "超薄磁吸卡片",
+    "protocols": [
+      "PD3.0",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "自带线 / 伸缩线",
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "苹果全家桶生态"
+    ],
+    "screen": "LED指示灯",
+    "portsText": "Type-C*1｜磁吸无线充*1",
+    "inputPower": "20W MAX",
+    "outputPower": "22.5W MAX",
+    "dimensions": "108.7*67.9*19.4mm",
+    "weight": "约211g",
+    "weightG": 211.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED指示灯"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜磁吸无线充*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、SCP、BPP、EPP"
+      },
+      {
+        "name": "输入功率",
+        "value": "20W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "22.5W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "108.7*67.9*19.4mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约211g"
+      }
+    ],
+    "launchDate": "2024-10",
+    "launchYear": "2024年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "wpb100p",
+    "name": "10号磁吸电能卡",
+    "tagline": "OPC放心充2.0｜55W MAX双向快充｜新一代硅碳负极电池",
+    "url": "https://cuktech.com.cn/products/wpb100p.html",
+    "buyUrl": "https://item.jd.com/100219801335.html?pcdk=I8dQe55zqvlTdDRtoDIeEUSE2C-yn2ox6AbbOd3K38g=.M8AW.sbc1",
+    "img": "/images/products/733ff955887ba06073b8ca476a5e9ad0.webp",
+    "colors": [
+      {
+        "name": "银白色",
+        "hex": "#b3b3b3",
+        "img": "/images/products/733ff955887ba06073b8ca476a5e9ad0.webp"
+      },
+      {
+        "name": "粉金色",
+        "hex": "#f0d6c7",
+        "img": "/images/products/6462a4477534f164b87df2c820a75a66.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "磁吸无线 + 有线",
+    "formFactor": "超薄磁吸卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "磁吸无线充",
+      "硅碳负极电芯"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*1｜磁吸无线充*1",
+    "inputPower": "55W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "106*71*17.7mm",
+    "weight": "约218g",
+    "weightG": 218.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜磁吸无线充*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、BPP、EPP"
+      },
+      {
+        "name": "输入功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "106*71*17.7mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约218g"
+      }
+    ],
+    "launchDate": "2025-10",
+    "launchYear": "2025年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb100p",
+    "name": "10号电能棒",
+    "tagline": "多口150W MAX大功率｜单口120W MAX快充｜ADC2.0自适应快充",
+    "url": "https://cuktech.com.cn/products/pb100p.html",
+    "buyUrl": "https://item.jd.com/100070524545.html",
+    "img": "/images/products/6eb1f46584e89fe152c743d591dc2ffc.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#c4c4c4",
+        "img": "/images/products/6eb1f46584e89fe152c743d591dc2ffc.webp"
+      },
+      {
+        "name": "钛黑色",
+        "hex": "#000000",
+        "img": "/images/products/eb3458a02a5536fc3e3043da59b8798d.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 150,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*1｜USB-A*1",
+    "inputPower": "90W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "143*45*33.4mm",
+    "weight": "约287.5g",
+    "weightG": 287.5,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "143*45*33.4mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约287.5g"
+      }
+    ],
+    "launchDate": "2023-10",
+    "launchYear": "2023年及更早",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb150s",
+    "name": "15号移动电源Air",
+    "tagline": "创新GaN技术｜新一代硅碳负极电池｜90W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/pb150s.html",
+    "buyUrl": "https://item.jd.com/100218290568.html?pcdk=pr0UYQwAROMsGqNflAjaj-h0TOqzqL-KVo233hQpXKOhFH3gO0eubV7Bve2XfqiV.rQ4a.tlbT",
+    "img": "/images/products/20b348d4c2dbffac5c383408ddc0deed.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#aeaeae",
+        "img": "/images/products/20b348d4c2dbffac5c383408ddc0deed.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "15000mAh",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 15000,
+    "capacityWh": 54.5,
+    "capacityTier": "15000mAh 均衡",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "氮化镓 GaN",
+      "硅碳负极电芯"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "65W MAX",
+    "outputPower": "100W MAX",
+    "dimensions": "132.1*72*21mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "15000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "132.1*72*21mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-06",
+    "launchYear": "2025年",
+    "refPrice": 249,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "pb200ps",
+    "name": "15号电能柱",
+    "tagline": "150W MAX大功率｜20000mAh超大容量｜笔记本100W MAX快充",
+    "url": "https://cuktech.com.cn/products/pb200ps.html",
+    "buyUrl": "https://item.jd.com/100063803015.html?pcdk=8hSE6Ux3p03DeYTLyHPwqG_N6MYEyKkEcvwftZDp5vE=.M8AW.sbc1",
+    "img": "/images/products/e3402b9c1444dbdd62249c923396aa06.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#bebebe",
+        "img": "/images/products/e3402b9c1444dbdd62249c923396aa06.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 150,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "90W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "163*57*39.9mm",
+    "weight": "约450g",
+    "weightG": 450.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0"
+      },
+      {
+        "name": "输入功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "163*57*39.9mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约450g"
+      }
+    ],
+    "launchDate": "2023-08",
+    "launchYear": "2023年及更早",
+    "refPrice": 299,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "lpb200n",
+    "name": "CP24电能块「自带线」",
+    "tagline": "iPhone/iPad全系满功率快充｜输入/输出皆40W MAX｜ADC快充多机型兼容",
+    "url": "https://cuktech.com.cn/products/lpb200n.html",
+    "buyUrl": "https://item.jd.com/100213757200.html?pcdk=ffgH5NLVl0mw2Jr7Ki3awR9RW6DatliyNC5NmY-sQ5s=.M8AW.sbc1",
+    "img": "/images/products/309489099d75418829286b6bf0c8700c.webp",
+    "colors": [
+      {
+        "name": "星云灰",
+        "hex": "#868487",
+        "img": "/images/products/8d2be8ad4873321432a21d83f637b020.webp"
+      },
+      {
+        "name": "银滩白",
+        "hex": "#eceef2",
+        "img": "/images/products/309489099d75418829286b6bf0c8700c.webp"
+      },
+      {
+        "name": "云水蓝",
+        "hex": "#d8eaf6",
+        "img": "/images/products/20d99d375487c54c87ba3438c4117aaf.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 40,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "40W MAX",
+    "outputPower": "40W MAX",
+    "dimensions": "158.7*70*29.7mm",
+    "weight": "约449g",
+    "weightG": 449.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "158.7*70*29.7mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约449g"
+      }
+    ],
+    "launchDate": "2025-04",
+    "launchYear": "2025年",
+    "refPrice": 135,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "p23",
+    "name": "20号电能柱",
+    "tagline": "多口210W MAX输出｜单口140W MAX闪充｜25000mAh容量",
+    "url": "https://cuktech.com.cn/products/p23.html",
+    "buyUrl": "https://item.jd.com/100053082396.html?pcdk=aB78wkeE-If8gx5CKudJRQ9lGK9UQfu7KefjCPhXU6E=.M8AW.sbc1",
+    "img": "/images/products/84dcf1d3aee5e4acb963ac79e5456d8d.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#a7a6a7",
+        "img": "/images/products/72c20a9f0b1887ec788ae750a1dd2c6a.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "25000mAh",
+    "numberFamily": "20号家族",
+    "edition": "标准版",
+    "maxPowerW": 210,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 25000,
+    "capacityWh": 90.8,
+    "capacityTier": "25000–40000mAh 巨无霸",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.1",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "110W MAX",
+    "outputPower": "140W MAX",
+    "dimensions": "159.9*55.1*55.1mm",
+    "weight": "约632g",
+    "weightG": 632.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "25000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.1、PPS、小米澎湃秒充、 QC3.0、AFC、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "110W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "140W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "159.9*55.1*55.1mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约632g"
+      }
+    ],
+    "launchDate": "2023-05",
+    "launchYear": "2023年及更早",
+    "refPrice": 699,
+    "priceTier": "400元以上 顶配/桌面/储能"
+  },
+  {
+    "slug": "pb062",
+    "name": "6号电能块",
+    "tagline": "比银行卡正面缩小21%｜耳机盒大小 收纳无忧｜55W MAX疾速闪充",
+    "url": "https://cuktech.com.cn/products/pb062.html",
+    "buyUrl": "https://item.jd.com/100198138919.html?sdx=ehi-lLxFuZiE6JnIYIFbjMEisTWYRHs5mDAJ6vQGKJXcPe_RLJVa5nXnoEDgVGGW&amp;pcdk=f8NEwMAHRDSMfRyC0EXUqN_OyauoWo2BJ4i3XyblK8G3oNTB6ljBWgISJVfmHbrY.rQ4a.tlbT",
+    "img": "/images/products/c965f57e2290a6715a5f8eac84580886.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#9c9c9c",
+        "img": "/images/products/c965f57e2290a6715a5f8eac84580886.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "6000mAh",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 6000,
+    "capacityWh": 21.8,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2",
+    "inputPower": "45W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "81.3*45*28.95mm",
+    "weight": "约153g",
+    "weightG": 153.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "6000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充"
+      },
+      {
+        "name": "输入功率",
+        "value": "45W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "81.3*45*28.95mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约153g"
+      }
+    ],
+    "launchDate": "2024-05",
+    "launchYear": "2024年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ps600n",
+    "name": "电能仓600",
+    "tagline": "升维驱动1000W｜600W MAX快速自充｜512Wh 高品质磷酸铁锂电池",
+    "url": "https://cuktech.com.cn/products/ps600n.html",
+    "buyUrl": "https://item.jd.com/100277514321.html?pcdk=96qhPLZSiyTF0XWSegvqMhZi0lUWJgMMtM2PqFpBTOI=.M8AW.sbc1",
+    "img": "/images/products/b39cbe68e2d08c016a1c99d276f1d623.webp",
+    "colors": [],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "户外电源",
+    "numberFamily": "户外储能",
+    "edition": "标准版",
+    "maxPowerW": 600,
+    "powerTier": "300W+ 桌面旗舰/储能",
+    "capacityMah": 160000,
+    "capacityWh": 512,
+    "capacityTier": "512Wh 户外储能",
+    "boarding": "超标/户外专用 (>160Wh)",
+    "portType": "桌面/储能多口集成",
+    "formFactor": "户外储能电站",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "SCP/FCP",
+      "AFC"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "桌面多设备中枢",
+      "小米澎湃生态",
+      "户外露营/消暑"
+    ],
+    "screen": "多功能数显屏",
+    "portsText": "AC*2(600W/升维1000W)｜Type-C*2｜USB-A*2｜车充口",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-07",
+    "launchYear": "2026年",
+    "refPrice": 1299,
+    "priceTier": "400元以上 顶配/桌面/储能"
+  },
+  {
+    "slug": "lpb150n",
+    "name": "CP26电能块「自带线」",
+    "tagline": "通过2026新国标3C认证｜2000+次磷酸铁锂长效电芯｜67W MAX编织自带线",
+    "url": "https://cuktech.com.cn/products/lpb150n.html",
+    "buyUrl": "https://item.jd.com/10237443426429.html",
+    "img": "/images/products/418d38961497a5774f685ef41ea91121.webp",
+    "colors": [
+      {
+        "name": "月白",
+        "hex": "#ededed",
+        "img": "/images/products/418d38961497a5774f685ef41ea91121.webp"
+      },
+      {
+        "name": "砚黑",
+        "hex": "#000000",
+        "img": "/images/products/579afb20f635da80d415fcc654425a19.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "15000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 67,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 15000,
+    "capacityWh": 54.5,
+    "capacityTier": "15000mAh 均衡",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "45W MAX",
+    "outputPower": "67W MAX",
+    "dimensions": "158.5*67.5*32.3mm",
+    "weight": "约463g",
+    "weightG": 463.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "15000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、FCP、SCP、AFC"
+      },
+      {
+        "name": "输入功率",
+        "value": "45W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "67W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "158.5*67.5*32.3mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约463g"
+      }
+    ],
+    "launchDate": "2026-10",
+    "launchYear": "2026年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb200",
+    "name": "15号电能柱SE",
+    "tagline": "双口100W MAX大功率｜笔记本电脑65W MAX充电｜67W MAX疾速闪充",
+    "url": "https://cuktech.com.cn/products/pb200.html",
+    "buyUrl": "https://item.jd.com/100106099450.html?pcdk=tJ7KiLhRC4foQ5YNBgVnc1q_3CPCtPQu2NO26Lqz4ec=.M8AW.sbc1",
+    "img": "/images/products/c3e6bd31d8695e3fcc11a9d1bdb380e3.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#c0c0c2",
+        "img": "/images/products/c3e6bd31d8695e3fcc11a9d1bdb380e3.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "67W MAX",
+    "outputPower": "100W MAX",
+    "dimensions": "152*44.4*52mm",
+    "weight": "约500g",
+    "weightG": 500.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "67W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "152*44.4*52mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约500g"
+      }
+    ],
+    "launchDate": "2024-04",
+    "launchYear": "2024年",
+    "refPrice": 229,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "lpb200nl",
+    "name": "CP24电能块「自带双线」",
+    "tagline": "自带双线 苹果MFi认证｜创新放心充模式｜iPhone全系满血快充",
+    "url": "https://cuktech.com.cn/products/lpb200nl.html",
+    "buyUrl": "https://item.jd.com/100169302041.html?pcdk=JuXDUnP0qlIDN1WDq30ZcgQuE-AX5lFAC5tZHILhusE=.M8AW.sbc1",
+    "img": "/images/products/9f47338954fb6b32ee724a1ee52351bf.webp",
+    "colors": [
+      {
+        "name": "月白",
+        "hex": "#e9e9e9",
+        "img": "/images/products/f3c0f1addad371434859eed023b0eb2e.webp"
+      },
+      {
+        "name": "渐变粉",
+        "hex": "#fde6e2",
+        "img": "/images/products/9f47338954fb6b32ee724a1ee52351bf.webp"
+      },
+      {
+        "name": "砚黑",
+        "hex": "#000000",
+        "img": "/images/products/f30cb68646410663edf20921dea0acc1.webp"
+      },
+      {
+        "name": "岩灰",
+        "hex": "#646464",
+        "img": "/images/products/f9595c0f5889d4660f9708b77c3ed89a.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 40,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP",
+      "Apple MFi"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1｜Lightning*1",
+    "inputPower": "40W MAX",
+    "outputPower": "40W MAX",
+    "dimensions": "125*72*31.9mm",
+    "weight": "约359.2g",
+    "weightG": 359.2,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1｜Lightning*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、QC3.0、FCP、SCP、AFC"
+      },
+      {
+        "name": "输入功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "125*72*31.9mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约359.2g"
+      }
+    ],
+    "launchDate": "2025-07",
+    "launchYear": "2025年",
+    "refPrice": 159,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb100s",
+    "name": "CP13电能块「口袋版」",
+    "tagline": "双向30W MAX快充｜仅银行卡正面大小｜多品牌机型快充",
+    "url": "https://cuktech.com.cn/products/pb100s.html",
+    "buyUrl": "https://item.jd.com/10095890025158.html?pcdk=24Byl2qUxqIp-E0BpRfm2ePXWRyB_TA3SxgyyLEpjWY=.M8AW.sbc1",
+    "img": "/images/products/3ba8fbe68f65d6f5f07e02b00d8ed8ce.webp",
+    "colors": [
+      {
+        "name": "落日橙",
+        "hex": "#f5a42f",
+        "img": "/images/products/78c5fa691ffdb0913e547462b0d8b093.webp"
+      },
+      {
+        "name": "沙滩粉",
+        "hex": "#ffe1e0",
+        "img": "/images/products/2468cbbc9edc161d87e6a0dddd70680c.webp"
+      },
+      {
+        "name": "亚钛灰",
+        "hex": "#cbcbcb",
+        "img": "/images/products/4a02553d633684d2f40322bdb30a9ec7.webp"
+      },
+      {
+        "name": "探索版白",
+        "hex": "#ededed",
+        "img": "/images/products/3ba8fbe68f65d6f5f07e02b00d8ed8ce.webp"
+      },
+      {
+        "name": "探索版黑",
+        "hex": "#000000",
+        "img": "/images/products/103a77ded3b486a023a6f2ad8f57465d.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 30,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态"
+    ],
+    "screen": "脉冲星轨灯带",
+    "portsText": "Type-C*1｜USB-A*1",
+    "inputPower": "30W MAX",
+    "outputPower": "30W MAX",
+    "dimensions": "80*57.82*28.4mm",
+    "weight": "约195g",
+    "weightG": 195.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "脉冲星轨灯带"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "30W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "30W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "80*57.82*28.4mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约195g"
+      }
+    ],
+    "launchDate": "2024-10",
+    "launchYear": "2024年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "pb1055",
+    "name": "10号电能棒Mini",
+    "tagline": "55W MAX疾速闪充｜可拆卸式自带线设计｜mini体积自在随行",
+    "url": "https://cuktech.com.cn/products/pb1055.html",
+    "buyUrl": "https://item.jd.com/100383093504.html?pcdk=aPq0ttZfYkR5Mk6OFecTLDFciTp7x3xDFlcMd7uNuuo=.M8AW.sbc1",
+    "img": "/images/products/f81a68acf635c47e4f0e652f5c55f61f.webp",
+    "colors": [
+      {
+        "name": "白色",
+        "hex": "#f0f0f0",
+        "img": "/images/products/f81a68acf635c47e4f0e652f5c55f61f.webp"
+      },
+      {
+        "name": "钛灰色",
+        "hex": "#c7c7c7",
+        "img": "/images/products/77d45d6d4aede396eb89932b3cc65e52.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "55W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "90.3*50.46*33mm",
+    "weight": "约217.5g",
+    "weightG": 217.5,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "90.3*50.46*33mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约217.5g"
+      }
+    ],
+    "launchDate": "2025-03",
+    "launchYear": "2025年",
+    "refPrice": 159,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb150p",
+    "name": "10号电能棒Plus",
+    "tagline": "120W MAX澎湃秒充｜100W MAX自充｜ADC2.0自适应快充",
+    "url": "https://cuktech.com.cn/products/pb150p.html",
+    "buyUrl": "https://item.jd.com/100165461100.html?pcdk=eRmJ8wL3piSFyOOD7JF13b_gCLD6Ngb1BqEwc3a_JleAHlzDh5HyW4_5CZG0EI3N.rQ4a.tlbT",
+    "img": "/images/products/4dcde3652766366e8b54a3a3443bdded.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#b4b4b4",
+        "img": "/images/products/4dcde3652766366e8b54a3a3443bdded.webp"
+      },
+      {
+        "name": "钛黑色",
+        "hex": "#000000",
+        "img": "/images/products/889217decd2197b717ca6626a4590846.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "15000mAh",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 15000,
+    "capacityWh": 54.5,
+    "capacityTier": "15000mAh 均衡",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "100W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "153.7*34.8*51mm",
+    "weight": "约345g",
+    "weightG": 345.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "15000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "153.7*34.8*51mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约345g"
+      }
+    ],
+    "launchDate": "2024-12",
+    "launchYear": "2024年",
+    "refPrice": 229,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "lpb252n",
+    "name": "25号电能块SE",
+    "tagline": "120W MAX大功率快充｜100W MAX极速自充｜25000mAh大容量",
+    "url": "https://cuktech.com.cn/products/lpb252n.html",
+    "buyUrl": "https://item.jd.com/100215888777.html?pcdk=OksckkJx-FOf-j9caMeYMGT95ceQxkYhh15OJ-x__lE=.M8AW.sbc1",
+    "img": "/images/products/1d8eaba15c10421d2f6c4f94d191a156.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#a0a0a0",
+        "img": "/images/products/ec11b938978f3bd91c76e4a96140f5b1.webp"
+      },
+      {
+        "name": "钛黑色",
+        "hex": "#000000",
+        "img": "/images/products/d75bb41b8c612ed883a270bbe23bffde.webp"
+      },
+      {
+        "name": "珠光白",
+        "hex": "#eae9e9",
+        "img": "/images/products/1d8eaba15c10421d2f6c4f94d191a156.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "25000mAh",
+    "numberFamily": "25号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 25000,
+    "capacityWh": 90.8,
+    "capacityTier": "25000–40000mAh 巨无霸",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "100W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "159.9*80.8*27.3mm",
+    "weight": "约543g",
+    "weightG": 543.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "25000mAh大容量"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "159.9*80.8*27.3mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约543g"
+      }
+    ],
+    "launchDate": "2025-11",
+    "launchYear": "2025年",
+    "refPrice": 179,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb200n",
+    "name": "CP25电能块「自带线」",
+    "tagline": "大容量 智能数显｜55W MAX 疾速快充｜自带双向快充线",
+    "url": "https://cuktech.com.cn/products/pb200n.html",
+    "buyUrl": "https://item.jd.com/100189039735.html?pcdk=479qwJI6zCNqAsfQyqax5Xt7ifpUL_xQxevC3tFBnH0=.M8AW.sbc1",
+    "img": "/images/products/f5db49242cf669936f0a09d49183ab5a.webp",
+    "colors": [
+      {
+        "name": "银滩白",
+        "hex": "#eae9e9",
+        "img": "/images/products/f5db49242cf669936f0a09d49183ab5a.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#585c64",
+        "img": "/images/products/05a0398d15f0ee708615637810d8fa4d.webp"
+      },
+      {
+        "name": "日落橙",
+        "hex": "#fd9644",
+        "img": "/images/products/12f4fbf60b75927fc03d72f66f8a8620.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "40W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "162*72*29.6mm",
+    "weight": "约501g",
+    "weightG": 501.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、FCP、SCP、AFC"
+      },
+      {
+        "name": "输入功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "162*72*29.6mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约501g"
+      }
+    ],
+    "launchDate": "2024-05",
+    "launchYear": "2024年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "wpb100n",
+    "name": "CP12磁吸电能块「支架款」",
+    "tagline": "支架、无线充二合一｜iPhone12-17全系通用｜苹果同源磁铁强劲吸力",
+    "url": "https://cuktech.com.cn/products/wpb100n.html",
+    "buyUrl": "https://item.jd.com/100120245353.html?pcdk=XQFAaONZajyasUgSiMOpXxc1Ieua6v64eCiDzQwzBRg=.M8AW.sbc1",
+    "img": "/images/products/448e34f5bc92f4f61b15a61336e9d39d.webp",
+    "colors": [
+      {
+        "name": "银滩白",
+        "hex": "#d2d2d2",
+        "img": "/images/products/fe8eaf6c67f804b094c4b9b7db6552fb.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 20,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "磁吸无线 + 有线",
+    "formFactor": "超薄磁吸卡片",
+    "protocols": [
+      "PD3.0",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "磁吸无线充",
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "苹果全家桶生态"
+    ],
+    "screen": "LED指示灯",
+    "portsText": "Type-C*1｜磁吸无线充*1",
+    "inputPower": "20W MAX",
+    "outputPower": "20W MAX",
+    "dimensions": "114.5*82.8*72.5mm",
+    "weight": "约208g（不含底座）",
+    "weightG": 208.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED指示灯"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜磁吸无线充*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、SCP、BPP、EPP"
+      },
+      {
+        "name": "输入功率",
+        "value": "20W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "20W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "114.5*82.8*72.5mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约208g（不含底座）"
+      }
+    ],
+    "launchDate": "2024-10",
+    "launchYear": "2024年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "bp01",
+    "name": "CP13电能块「Power-Pin款」",
+    "tagline": "模块化可拓展｜Power-Pin磁吸快拆接口｜兼容多种主流快充协议",
+    "url": "https://cuktech.com.cn/products/bp01.html",
+    "buyUrl": "https://item.jd.com/100287535785.html?pcdk=3qrLqxtgGKUp00Zx7FhOircv36AxrSolQzPR5qdnON4=.M8AW.sbc1",
+    "img": "/images/products/e10da1c5f59ae682cb875c5b5d412f50.webp",
+    "colors": [
+      {
+        "name": "银滩白",
+        "hex": "#e9e9e9",
+        "img": "/images/products/e10da1c5f59ae682cb875c5b5d412f50.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 33,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "单口/常规多口",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "磁吸无线充",
+      "Power-Pin模块化"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态"
+    ],
+    "screen": "指示灯",
+    "portsText": "Type-C*1",
+    "inputPower": "27W MAX",
+    "outputPower": "33W MAX",
+    "dimensions": "52.8+104.8*27mm",
+    "weight": "约224g",
+    "weightG": 224.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "指示灯"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充"
+      },
+      {
+        "name": "输入功率",
+        "value": "27W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "33W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "52.8+104.8*27mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约224g"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "pb200u",
+    "name": "15号电能柱Ultra",
+    "tagline": "双口 165W MAX 狂暴自充｜多口210W MAX 超级输出｜1.3英寸 TFT万象屏",
+    "url": "https://cuktech.com.cn/products/pb200u.html",
+    "buyUrl": "https://item.jd.com/100114139687.html?pcdk=HzlBnyh-qkfVqib9AY1PPisI-orivS5s63IS6sdzREI=.M8AW.sbc1",
+    "img": "/images/products/796860ac39aad2fbed20024e4c8b3b7a.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#969696",
+        "img": "/images/products/796860ac39aad2fbed20024e4c8b3b7a.webp"
+      },
+      {
+        "name": "钛黑色",
+        "hex": "#000000",
+        "img": "/images/products/308bf098d199e8cd2940fe79b33758f5.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "数字系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 210,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.1",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "140W MAX",
+    "outputPower": "210W MAX",
+    "dimensions": "152*44.5*58.1mm",
+    "weight": "约590g",
+    "weightG": 590.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.1、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "140W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "210W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "152*44.5*58.1mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约590g"
+      }
+    ],
+    "launchDate": "2024-08",
+    "launchYear": "2024年",
+    "refPrice": 399,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "lpb100",
+    "name": "CP13电能块「自带线」",
+    "tagline": "自带双向编织快充线｜33W MAX多品牌快充｜仅银行卡正面大小",
+    "url": "https://cuktech.com.cn/products/lpb100.html",
+    "buyUrl": "https://item.jd.com/100121490837.html?pcdk=gDk7OJY35E1RD2k4LRk7k-rqa6_1NS-TucJXJbXPbh8=.M8AW.sbc1",
+    "img": "/images/products/41f8ee5c63bc7ba574c40c7fc8d8a1e2.webp",
+    "colors": [
+      {
+        "name": "冰川白",
+        "hex": "#ebebeb",
+        "img": "/images/products/41f8ee5c63bc7ba574c40c7fc8d8a1e2.webp"
+      },
+      {
+        "name": "亚钛灰",
+        "hex": "#c2c2c2",
+        "img": "/images/products/d471bec3e5869cce1e7bb312cddba9ad.webp"
+      },
+      {
+        "name": "沙滩粉",
+        "hex": "#fce9e9",
+        "img": "/images/products/7034d7e4bfcd66c893734096a578fb1a.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#737373",
+        "img": "/images/products/2b475b2e9dfd46d9229a69749eda4e86.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "10000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 33,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态"
+    ],
+    "screen": "脉冲星轨灯带",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "27W MAX",
+    "outputPower": "33W MAX",
+    "dimensions": "90*58.5*29mm",
+    "weight": "约215g",
+    "weightG": 215.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "脉冲星轨灯带"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "27W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "33W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "90*58.5*29mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约215g"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "lpb200nc",
+    "name": "CP25电能块「双C线」",
+    "tagline": "自带双C编织快充线｜兼容多品牌机型快充｜差旅适用 笔记本应急补能",
+    "url": "https://cuktech.com.cn/products/lpb200nc.html",
+    "buyUrl": "https://item.jd.com/100353767972.html?pcdk=UUO-NFzMNnKIMPKKC_7vmyjevMbuYQimQoF_dq6-Kfs=.M8AW.sbc1",
+    "img": "/images/products/7584718340e87c82fd03926b34c0227c.webp",
+    "colors": [
+      {
+        "name": "霜瓷白",
+        "hex": "#efefef",
+        "img": "/images/products/7584718340e87c82fd03926b34c0227c.webp"
+      },
+      {
+        "name": "暮山紫",
+        "hex": "#dfd6e9",
+        "img": "/images/products/0a73804e55dd3dcb6e31e797aaae45aa.webp"
+      },
+      {
+        "name": "曜石黑",
+        "hex": "#000000",
+        "img": "/images/products/95e85bba4689a0e4361983da4511d60a.webp"
+      }
+    ],
+    "mainCategory": "移动电源",
+    "baseCategory": "移动电源",
+    "series": "CP系列",
+    "officialSubcat": "20000mAh",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "小米澎湃生态"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*3｜USB-A*1",
+    "inputPower": "45W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "126.8*73.7*34mm",
+    "weight": "约385g",
+    "weightG": 385.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*3｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、FCP、SCP、AFC"
+      },
+      {
+        "name": "输入功率",
+        "value": "45W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "126.8*73.7*34mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约385g"
+      }
+    ],
+    "launchDate": "2026-06",
+    "launchYear": "2026年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "cc903p",
+    "name": "10号车充「伸缩线」",
+    "tagline": "自带约70CM快充伸缩线｜车辆电压监测/功率显示｜90W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/cc903p.html",
+    "buyUrl": "https://item.jd.com/100214415483.html?pcdk=JEBYR3TDhALLFqvcbneFiya0LJWHtjIf4u8In64Al2c=.M8AW.sbc1",
+    "img": "/images/products/b4d1589d6a2aa7d0771627e33be5ec85.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#939393",
+        "img": "/images/products/b4d1589d6a2aa7d0771627e33be5ec85.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "车载充电器",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 90,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "车载充电器",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "车载通勤快充",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "90W MAX",
+    "dimensions": "96*55*50mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "12-24V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "96*55*50mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-10",
+    "launchYear": "2025年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ad653w",
+    "name": "CP6氮化镓充电器「伸缩线」",
+    "tagline": "自带约0.7米伸缩线｜67W MAX澎湃秒充｜2C1A三口同充",
+    "url": "https://cuktech.com.cn/products/ad653w.html",
+    "buyUrl": "https://item.jd.com/100246243052.html?pcdk=mo6YfWavGVYg5NHHPxShEeKxSEKg7JEYjnqhDe4lnGg=.M8AW.sbc1",
+    "img": "/images/products/28ea133821d724970d841f753817d686.webp",
+    "colors": [
+      {
+        "name": "白色",
+        "hex": "#eaeaea",
+        "img": "/images/products/28ea133821d724970d841f753817d686.webp"
+      },
+      {
+        "name": "黑色",
+        "hex": "#000000",
+        "img": "/images/products/e1c16f6f4552215364f04405a98a19a0.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 67,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "67W MAX",
+    "dimensions": "52.5*51*50.75mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "67W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "52.5*51*50.75mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-06",
+    "launchYear": "2025年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ba652u",
+    "name": "10号充电器二合一Fusion",
+    "tagline": "首发自研双擎模式｜充电宝/充电器二合一｜多口134W MAX快充",
+    "url": "https://cuktech.com.cn/products/ba652u.html",
+    "buyUrl": "https://item.jd.com/100288112844.html?pcdk=zZquaBcAJxITKf0YR0kwCyaD2lDvPFiqn2HzPOydTFI=.M8AW.sbc1",
+    "img": "/images/products/c46d1666d4634c1aa8a0fe5717d1c11c.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#6a6a6a",
+        "img": "/images/products/c46d1666d4634c1aa8a0fe5717d1c11c.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "多功能充电器",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 134,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "充宝二合一 Fusion",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "1.3英寸",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "116.3*45.4*45.9mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "1.3英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、UFCS、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "116.3*45.4*45.9mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "是"
+      }
+    ],
+    "launchDate": "2025-10",
+    "launchYear": "2025年",
+    "refPrice": 299,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "ad1404u",
+    "name": "15号氮化镓充电器",
+    "tagline": "PD 3.1 140W 大功率｜3C1A 四口同充｜笔记本持久满功率快充",
+    "url": "https://cuktech.com.cn/products/ad1404u.html",
+    "buyUrl": "https://item.jd.com/100068768072.html?pcdk=Td3mmNgdu_OHAtACyD1NOjnnJgaYKA5LZ6mhBIzZr3w=.M8AW.sbc1",
+    "img": "/images/products/45da61608a81a6bd4bdda1379fbc55dc.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#b1b1b1",
+        "img": "/images/products/45da61608a81a6bd4bdda1379fbc55dc.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "140W及以上",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 140,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.1",
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*3｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "140W MAX",
+    "dimensions": "79.9*65*32mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "140W MAX "
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*3｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "79.9*65*32mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2023-12",
+    "launchYear": "2023年及更早",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad653c",
+    "name": "氮化镓充电器65W",
+    "tagline": "65W MAX澎湃秒充｜2C1A 三口同充｜对比常规67W缩小48%",
+    "url": "https://cuktech.com.cn/products/ad653c.html",
+    "buyUrl": "https://item.jd.com/100163943092.html?pcdk=7FEw6SDhUCgHvHEXQjZ40x21yNrp1dV9vcg-aeaFiWw=.M8AW.sbc1",
+    "img": "/images/products/38a15a8914d1fb3b26bbd25c199d8395.webp",
+    "colors": [
+      {
+        "name": "灰色",
+        "hex": "#b4b4b4",
+        "img": "/images/products/38a15a8914d1fb3b26bbd25c199d8395.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "通用配件",
+    "edition": "标准版",
+    "maxPowerW": 67,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "53*28*53.9mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD、QC、AFC、FCP、SCP、PPS、小米澎湃秒充"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "53*28*53.9mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2023-11",
+    "launchYear": "2023年及更早",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ba651",
+    "name": "CP16二合一电能块",
+    "tagline": "充电宝/充电器二合一｜小米67W MAX快充｜ADC2.0多协议快充",
+    "url": "https://cuktech.com.cn/products/ba651.html",
+    "buyUrl": "https://item.jd.com/100178271786.html?pcdk=JWOrNdCLlCKTvbuChpV5v_WY8ke1EOvB04Efp_mN0JU=.M8AW.sbc1",
+    "img": "/images/products/64e8106c54b4e9eae58061f4e29cdae9.webp",
+    "colors": [
+      {
+        "name": "灰色",
+        "hex": "#bababa",
+        "img": "/images/products/64e8106c54b4e9eae58061f4e29cdae9.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "多功能充电器",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 67,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "充宝二合一 Fusion",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "ADC协议转换/2.0",
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "67W MAX",
+    "dimensions": "80*61.5*33.5mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "67W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD、QC、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP、Apple 2.4A"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "80*61.5*33.5mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": 169,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "wcj153",
+    "name": "10号车载磁吸无线充「伸缩线」",
+    "tagline": "支持磁吸无线充/磁吸有线充｜自带约0.7m伸缩快充线｜三口100W MAX大功率",
+    "url": "https://cuktech.com.cn/products/wcj153.html",
+    "buyUrl": "https://item.jd.com/100380287460.html?pcdk=REGZqMtqXZtkBLIM12hB2n3t9Gx_CotoSuUZ2kJlEcE=.M8AW.sbc1",
+    "img": "/images/products/7e57f50ca2642696939165fe763074e3.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#919193",
+        "img": "/images/products/7e57f50ca2642696939165fe763074e3.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "车载充电器",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "车载充电器",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "SCP/FCP"
+    ],
+    "features": [
+      "自带线 / 伸缩线",
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "车载通勤快充",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*1｜USB-A*1｜磁吸无线充*1",
+    "inputPower": "",
+    "outputPower": "90W MAX",
+    "dimensions": "80*59*42mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "12-24V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD、PPS、UFCS、QC、FCP、SCP、小米澎湃秒充"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜USB-A*1｜磁吸无线充*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "80*59*42mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-07",
+    "launchYear": "2026年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad902s",
+    "name": "6号氮化镓电能卡片Air",
+    "tagline": "纤薄便携 无感随行｜90W MAX高速充能｜ADC2.0 多品牌机型快充",
+    "url": "https://cuktech.com.cn/products/ad902s.html",
+    "buyUrl": "https://item.jd.com/100301321393.html?pcdk=JecIPTGUcGIkoX1YesMP1xukIh9txOGr5N-ljxOmjdM=.M8AW.sbc1",
+    "img": "/images/products/bc1b6d56e8d025f0844ec170f9ea8607.webp",
+    "colors": [
+      {
+        "name": "皓月白",
+        "hex": "#d2d2d2",
+        "img": "/images/products/bc1b6d56e8d025f0844ec170f9ea8607.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#575757",
+        "img": "/images/products/fa9a6c2e4de948de5ed90627609b628f.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 90,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "90W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、UFCS、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-07",
+    "launchYear": "2026年",
+    "refPrice": 119,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "cc652",
+    "name": "6号车充「伸缩线」",
+    "tagline": "自带约70cm伸缩线｜77W MAX双口快充｜车辆电压监测/功率显示",
+    "url": "https://cuktech.com.cn/products/cc652.html",
+    "buyUrl": "https://item.jd.com/10232477347232.html?pcdk=C08a3-1wysOZUC6dMIelKm0dhGai3ILniBmG3oyGbnM=.M8AW.sbc1",
+    "img": "/images/products/4f5da867b7fc7e4884b2500f7548cbe2.webp",
+    "colors": [
+      {
+        "name": "黑色",
+        "hex": "#000000",
+        "img": "/images/products/4f5da867b7fc7e4884b2500f7548cbe2.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "车载充电器",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 77,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "车载充电器",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "自带线 / 伸缩线"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "车载通勤快充",
+      "小米澎湃生态"
+    ],
+    "screen": "0.77英寸",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "96.5*54.5*30mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "0.77英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "12-24V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "96.5*54.5*30mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-08",
+    "launchYear": "2026年",
+    "refPrice": 79,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ac452",
+    "name": "CP6电能充Mini",
+    "tagline": "iPhone/iPad满速快充｜67W MAX 便携小体积｜低温快充 呵护爱机",
+    "url": "https://cuktech.com.cn/products/ac452.html",
+    "buyUrl": "https://item.jd.com/100397263796.html?pcdk=ph2Fe0yFS8bihT4GfvcoWA0ePAi9nkekxRaWtakowMY=.M8AW.sbc1",
+    "img": "/images/products/213573cac8390433e1f161e91f0f6df7.webp",
+    "colors": [
+      {
+        "name": "白色",
+        "hex": "#fafafa",
+        "img": "/images/products/2324036baf338c2ad16b415e28c91e40.webp"
+      },
+      {
+        "name": "黑色",
+        "hex": "#000000",
+        "img": "/images/products/065b06115ca2ca734869508d8114709f.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 67,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS"
+    ],
+    "features": [],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "67W MAX",
+    "dimensions": "36*36*50.5mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "67W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、UFCS、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "36*36*50.5mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-08",
+    "launchYear": "2026年",
+    "refPrice": 79,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ta1408",
+    "name": "15号电能基站（万象屏套装）",
+    "tagline": "华为、小米跨生态快充｜单口140W MAX大功率｜AC+USB 8口集成",
+    "url": "https://cuktech.com.cn/products/ta1408.html",
+    "buyUrl": "https://item.jd.com/10238212760181.html",
+    "img": "/images/products/bfca00385617bd1d99cdada7b18e844d.webp",
+    "colors": [],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "桌面充电站",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 140,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "桌面/储能多口集成",
+    "formFactor": "桌面充电基站",
+    "protocols": [
+      "PD3.1",
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "桌面多设备中枢",
+      "小米澎湃生态"
+    ],
+    "screen": "2.8英寸磁吸万象屏",
+    "portsText": "Type-C*3｜USB-A*1｜AC*4",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-10",
+    "launchYear": "2026年",
+    "refPrice": 399,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "ad653u",
+    "name": "6号屏显充Ultra",
+    "tagline": "智能识别iPhone15-17｜OPC放心充2.0｜100W MAX大功率",
+    "url": "https://cuktech.com.cn/products/ad653u.html",
+    "buyUrl": "https://item.jd.com/100244560795.html?pcdk=ebIG_cqSp4zzvOzKd_IKFPJPVlUSCWM8Liyz_li1osc=.M8AW.sbc1",
+    "img": "/images/products/68689034f3eafa6b262e694cbb19e7ac.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#d0d0d0",
+        "img": "/images/products/68689034f3eafa6b262e694cbb19e7ac.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "0.96英寸",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "100W MAX",
+    "dimensions": "36.5*47.5*64mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "0.96英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、QC3.0、UFCS、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "36.5*47.5*64mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-03",
+    "launchYear": "2026年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad652s",
+    "name": "6号氮化镓电能卡片",
+    "tagline": "65W MAX小米澎湃秒充｜对比常规65W缩小41%｜多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ad652s.html",
+    "buyUrl": "https://item.jd.com/100125429325.html?pcdk=Z6PAMFb7t5BLgA5eNExDFPjG14kF2zUT_hZZWWoVbPg=.M8AW.sbc1",
+    "img": "/images/products/4f41ccacdaf7ac10b1020bcec95f9e5f.webp",
+    "colors": [
+      {
+        "name": "皓月白",
+        "hex": "#efefef",
+        "img": "/images/products/4f41ccacdaf7ac10b1020bcec95f9e5f.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#8d8f93",
+        "img": "/images/products/1754a8f1f949bf37e8cc0eeba7cd101b.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 65,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2024-11",
+    "launchYear": "2024年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ta1208",
+    "name": "10号电能基站",
+    "tagline": "AC+USB 8口集成｜2.8英寸多功能万象屏｜米家Wi-Fi/蓝牙双模连接",
+    "url": "https://cuktech.com.cn/products/ta1208.html",
+    "buyUrl": "https://item.jd.com/100271388035.html?pcdk=mrZhBf8B4V-aUCPAppepG0ZtmG3RrT0rp86M2fuCIR4=.M8AW.sbc1",
+    "img": "/images/products/310a17be0a980436e8c83da105f2c4e6.webp",
+    "colors": [],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "桌面充电站",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "桌面/储能多口集成",
+    "formFactor": "桌面充电基站",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "米家APP智控",
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "桌面多设备中枢",
+      "小米澎湃生态"
+    ],
+    "screen": "2.8英寸磁吸万象屏",
+    "portsText": "Type-C*3｜USB-A*1｜AC*4 (2500W)",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-05",
+    "launchYear": "2026年",
+    "refPrice": 299,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "ad1203p",
+    "name": "10号氮化镓充电器Mini",
+    "tagline": "对比常规充电器缩小约38%｜ADC 2.1全时动态功率分配｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ad1203p.html",
+    "buyUrl": "https://item.jd.com/100280149890.html?pcdk=YxNMkkCHw4ClVuL-lQ5faIag0mVXeuwIravXfyz3ugM=.M8AW.sbc1",
+    "img": "/images/products/1f031af57b6bb04d0fe465dd911cdc21.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#909090",
+        "img": "/images/products/1f031af57b6bb04d0fe465dd911cdc21.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "100W-120W",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "44.5*39*60mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "44.5*39*60mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-07",
+    "launchYear": "2025年",
+    "refPrice": 179,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ac30s",
+    "name": "氮化镓充电器30W",
+    "tagline": "苹果8-16全系快充｜全天候智能温控｜90° 可折叠插脚",
+    "url": "https://cuktech.com.cn/products/ac30s.html",
+    "buyUrl": "https://item.jd.com/10196874632576.html?pcdk=EtEs57IookSrR7szWibB-lI_djMdpUABIANdxQGaxX1-YfgYX7P6aI5Uo4FG0yrf.3z6a.aI3x&amp;spmTag=YTAyMTkuYjAwMjM1Ni5jMDAwMDcyMTAua2V5d29yZF9lbnRlciU0MDE3ODYwMTQ0NTEyMTMlMjMxNzcxOTE3OTA1NjgzMTAwMzEyNjk5NyUyMzI3NjkwODQxOSUyQ2Ew",
+    "img": "/images/products/018d314bcbe3da5f8ca117679829f73f.webp",
+    "colors": [
+      {
+        "name": "透白",
+        "hex": "#fafafa",
+        "img": "/images/products/018d314bcbe3da5f8ca117679829f73f.webp"
+      },
+      {
+        "name": "粉色",
+        "hex": "#ffe5ee",
+        "img": "/images/products/4385035b3a9c5a94e5aa9eb6a2f09a0b.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "40W以下",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 30,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "单口/常规多口",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*1",
+    "inputPower": "",
+    "outputPower": "30W MAX",
+    "dimensions": "31*31*38mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "30W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "31*31*38mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2023",
+    "launchYear": "2023年及更早",
+    "refPrice": 39,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ad653",
+    "name": "6号充电器Mini",
+    "tagline": "体积缩小约50%｜ADC2.0多协议快充｜90W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ad653.html",
+    "buyUrl": "https://item.jd.com/100213696319.html?pcdk=9BWyMNPM3Ds3Z9Dk7YgnJyVp0fFaLYyoXAMr5qEVers=.M8AW.sbc1",
+    "img": "/images/products/0a9c5d39cbb2df31063b9aba4ff4189e.webp",
+    "colors": [
+      {
+        "name": "白色",
+        "hex": "#efefef",
+        "img": "/images/products/0a9c5d39cbb2df31063b9aba4ff4189e.webp"
+      },
+      {
+        "name": "黑色",
+        "hex": "#000000",
+        "img": "/images/products/06b6220f5e99e3f23f98869966a459bd.webp"
+      },
+      {
+        "name": "蓝色",
+        "hex": "#ccefff",
+        "img": "/images/products/9d9cb370417773530636217fbd0ac461.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "65W-100W",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 90,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "90W MAX",
+    "dimensions": "32*41*60mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD、QC、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "32*41*60mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-01",
+    "launchYear": "2026年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ad1003",
+    "name": "10号氮化镓充电器SE",
+    "tagline": "120W MAX澎湃秒充｜120W MAX澎湃秒充｜2C1A多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ad1003.html",
+    "buyUrl": "https://item.jd.com/100109850408.html?pcdk=-UloInrhrx5ji57G6vTnlvz-3rnxRdKOwCBjsQXQVDw=.M8AW.sbc1",
+    "img": "/images/products/47d6faccadfe3c72c161bc50fff925bb.webp",
+    "colors": [
+      {
+        "name": "银滩白",
+        "hex": "#e2ebf1",
+        "img": "/images/products/b84fe82114eba50af7623e76255d5f17.webp"
+      },
+      {
+        "name": "星云灰",
+        "hex": "#69686d",
+        "img": "/images/products/d729e7d8273b2fb7701e1763b3d49970.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "100W-120W",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "73*57*32mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、UFCS、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "73*57*32mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-10",
+    "launchYear": "2025年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ta1406",
+    "name": "15号超级电能站",
+    "tagline": "6台设备同时充能｜140W MAX高速快充｜1.83英寸TFT万象屏",
+    "url": "https://cuktech.com.cn/products/ta1406.html",
+    "buyUrl": "https://item.jd.com/100288586810.html?pcdk=e6fPfhOcBBYMWJWnh9nXY4C7BrFTzds5preXLaGJl7o=.M8AW.sbc1",
+    "img": "/images/products/7dcd7d2d2a8925c6a3b958ba95cf5c25.webp",
+    "colors": [],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "桌面充电站",
+    "numberFamily": "15号家族",
+    "edition": "标准版",
+    "maxPowerW": 140,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "桌面/储能多口集成",
+    "formFactor": "桌面充电基站",
+    "protocols": [
+      "PD3.1",
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "桌面多设备中枢",
+      "小米澎湃生态"
+    ],
+    "screen": "1.83英寸TFT万象屏",
+    "portsText": "Type-C*2｜USB-A*1｜自带0.7m伸缩C线｜磁吸无线｜TWS无线",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025-10",
+    "launchYear": "2025年",
+    "refPrice": 399,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "a18c",
+    "name": "氮化镓充电器30W",
+    "tagline": "苹果8-16全系快充｜全天候智能温控｜对比常规30W缩小45%",
+    "url": "https://cuktech.com.cn/products/a18c.html",
+    "buyUrl": "https://item.jd.com/100102757196.html?pcdk=b0vvn4QCFqUmmnFm8bqy0utDkx3pQenuIvp94ts7QkM=.M8AW.sbc1",
+    "img": "/images/products/a9c5d2c44b89832f67ba6d8bbe1f53bd.webp",
+    "colors": [
+      {
+        "name": "灰色",
+        "hex": "#c7c7c7",
+        "img": "/images/products/a9c5d2c44b89832f67ba6d8bbe1f53bd.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "40W以下",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 30,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "单口/常规多口",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "Type-C*1",
+    "inputPower": "",
+    "outputPower": "30W MAX",
+    "dimensions": "40*26*63.1mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "30W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "40*26*63.1mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2022-08",
+    "launchYear": "2023年及更早",
+    "refPrice": 29.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ac301",
+    "name": "CP3氮化镓充电器",
+    "tagline": "iPhone 17全系40W MAX快充｜德国TÜV莱茵「放心充」认证｜对比国标温度再低11%",
+    "url": "https://cuktech.com.cn/products/ac301.html",
+    "buyUrl": "https://item.jd.com/10156875935028.html?pcdk=5OfOSOStqM_ysaIJCKmPTMV_Ea8aCNkPAycDj4ya1xo=.M8AW.sbc1",
+    "img": "/images/products/e1733759790098ac46eaa4a6d814bc48.webp",
+    "colors": [
+      {
+        "name": "白色",
+        "hex": "#ffffff",
+        "img": "/images/products/32ca7c370d4d989f86b985cff8c5e137.webp"
+      },
+      {
+        "name": "蓝色",
+        "hex": "#c7eeff",
+        "img": "/images/products/35f11e7f92be5b187466e07713d27292.webp"
+      },
+      {
+        "name": "粉色",
+        "hex": "#ffe0eb",
+        "img": "/images/products/f5d050382ca5522c3d958fe542da0271.webp"
+      },
+      {
+        "name": "黑色",
+        "hex": "#000000",
+        "img": "/images/products/e1733759790098ac46eaa4a6d814bc48.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "CP系列",
+    "officialSubcat": "40W以下",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 40,
+    "powerTier": "≤40W 轻量便携",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "单口/常规多口",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "Type-C*1",
+    "inputPower": "",
+    "outputPower": "40W MAX",
+    "dimensions": "32*32*39mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "32*32*39mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-05",
+    "launchYear": "2025年",
+    "refPrice": 49,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ad1204u",
+    "name": "10号氮化镓充电器Ultra",
+    "tagline": "可接入米家APP｜1.57英寸万象屏｜4重快充策略组合",
+    "url": "https://cuktech.com.cn/products/ad1204u.html",
+    "buyUrl": "https://item.jd.com/100241977018.html?pcdk=MrLcjfsWcFg1ykJUG0T24cIzFX1ieRKiZCHgNnJIMrI=.M8AW.sbc1",
+    "img": "/images/products/c2df8385beb9cf8d8b0779f851db8f71.webp",
+    "colors": [
+      {
+        "name": "钛灰色",
+        "hex": "#b1b1b1",
+        "img": "/images/products/c2df8385beb9cf8d8b0779f851db8f71.webp"
+      }
+    ],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "100W-120W",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "单口/常规多口",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "米家APP智控",
+      "氮化镓 GaN"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态"
+    ],
+    "screen": "1.57英寸",
+    "portsText": "Type-C*3+USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "67*76*33mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "1.57英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*3+USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "67*76*33mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-06",
+    "launchYear": "2025年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ta3005u",
+    "name": "30号桌面充Ultra",
+    "tagline": "游戏本 300W MAX供电｜1.83英寸 IPS 万象屏｜智能动态功率调节",
+    "url": "https://cuktech.com.cn/products/ta3005u.html",
+    "buyUrl": "https://item.jd.com/100176230601.html?pcdk=enxvuNlLVOJNEJlCE_1QQp9aAycMTgVGXEZa5heyyY8=.M8AW.sbc1",
+    "img": "/images/products/1b93d20bb4f2464cf2509be607de6991.webp",
+    "colors": [],
+    "mainCategory": "充电器",
+    "baseCategory": "充电器",
+    "series": "数字系列",
+    "officialSubcat": "桌面充电站",
+    "numberFamily": "30号家族",
+    "edition": "标准版",
+    "maxPowerW": 300,
+    "powerTier": "300W+ 桌面旗舰/储能",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "桌面/储能多口集成",
+    "formFactor": "桌面充电基站",
+    "protocols": [
+      "PD3.1",
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "UFCS"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "桌面多设备中枢",
+      "小米澎湃生态"
+    ],
+    "screen": "1.83英寸IPS万象屏",
+    "portsText": "DC 300W*1｜Type-C*3｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025-05",
+    "launchYear": "2025年",
+    "refPrice": 649,
+    "priceTier": "400元以上 顶配/桌面/储能"
+  },
+  {
+    "slug": "b06",
+    "name": "5号碱性电池10粒装-普通版",
+    "tagline": "超5亿粒销量｜7年长效存放｜4重防漏液举措",
+    "url": "https://cuktech.com.cn/products/b06.html",
+    "buyUrl": "https://item.jd.com/100051497462.html?pcdk=i26uzxJeCHdQ6E7XDsN5PDEEj2m0AMVwxFISJfh50eM=.M8AW.sbc1",
+    "img": "/images/products/f3a4b4d49f6455241f6682c68345b32f.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "电池",
+    "officialSubcat": "5号电池",
+    "numberFamily": "通用配件",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "其他配件/电池",
+    "formFactor": "碱性/锂电干电池",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2023",
+    "launchYear": "2023年及更早",
+    "refPrice": 9.4,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "b07",
+    "name": "7号碱性电池10粒装-普通版",
+    "tagline": "超5亿粒销量｜7年长效存放｜无汞无镉绿色环保",
+    "url": "https://cuktech.com.cn/products/b07.html",
+    "buyUrl": "https://item.jd.com/100051497442.html?pcdk=3Tw86e8L9wwZU9FGPs1EtnM1mm07UOxG-p7RkbHFRA8=.M8AW.sbc1",
+    "img": "/images/products/cee28291ec3f2a826e7230d3f29638a4.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "电池",
+    "officialSubcat": "7号电池",
+    "numberFamily": "通用配件",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "其他配件/电池",
+    "formFactor": "碱性/锂电干电池",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2023",
+    "launchYear": "2023年及更早",
+    "refPrice": 9.4,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "cr2032",
+    "name": "纽扣电池5粒装",
+    "tagline": "大容量持久耐用｜无汞无镉｜3V锂电池",
+    "url": "https://cuktech.com.cn/products/cr2032.html",
+    "buyUrl": "https://item.jd.com/100152981011.html?pcdk=0EB21kzX5cWbCVuCfok4zfSk-vLWvkSVL1CNsySFBsI=.M8AW.sbc1",
+    "img": "/images/products/d6b5d8eac5d4042e382704ab0e70589e.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "电池",
+    "officialSubcat": "纽扣电池",
+    "numberFamily": "通用配件",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "其他配件/电池",
+    "formFactor": "碱性/锂电干电池",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "al003",
+    "name": "CP柔光随身灯",
+    "tagline": "光线均匀 呵护双眼｜随心弯折 持久耐用｜五档调光 随需而变",
+    "url": "https://cuktech.com.cn/products/al003.html",
+    "buyUrl": "https://item.jd.com/10149465519472.html?pcdk=vSv2YLOSd5iyx9R9Dzu0TAX0_iYC99GT1Ji2WFxtEhg=.M8AW.sbc1",
+    "img": "/images/products/fff576ebc4e90b826b584b3ee5d2e389.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "随身灯",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "其他配件/电池",
+    "formFactor": "随身小配件",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 19.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc310n",
+    "name": "3A 快充数据线（1m）",
+    "tagline": "支持iPhone 15/16 全系｜3A大电流快充｜充电、数据传输二合一",
+    "url": "https://cuktech.com.cn/products/ctc310n.html",
+    "buyUrl": "https://item.jd.com/10213534895608.html?pcdk=JbMh2xaxhRCCAbqHJHMEepEqaam4w9WXzo6N74GcGJhVahuk74pgefy__6n7b4pa.rQ4a.tlbT&amp;spmTag=YTAyMTkuYjAwMjM1Ni5jMDAwMDcyMTAua2V5d29yZF9lbnRlciU0MDE3ODYwODM1ODU1ODQlMjMxNzcxOTE3OTA1NjgzMTAwMzEyNjk5NyUyMzc3NTc0NzEzMiUyQ2Ew",
+    "img": "/images/products/07436e061bbbf6e3b5e8ebfbeb748fe8.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "USB-A to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 60,
+    "powerTier": "快充线材 (60W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "USB-A to C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "klc-5497-al870",
+    "name": "苹果MFi认证快充线 （1m）",
+    "tagline": "苹果MFi认证｜苹果8-14全系适用｜充电、数据传输二合一",
+    "url": "https://cuktech.com.cn/products/klc-5497-al870.html",
+    "buyUrl": "https://item.jd.com/10084572504318.html?pcdk=rNUySxkhVSLRkob_enchdMinKXnzQbOYWsaEjyHTD-w=.M8AW.sbc1",
+    "img": "/images/products/ddb31274fd151ba06bdd94daba096def.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to Lightning",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 27,
+    "powerTier": "快充线材 (27W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "C to Lightning / MFi",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "Apple MFi"
+    ],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "ctl301",
+    "name": "CP苹果转接头",
+    "tagline": "苹果MFi认证｜Lightning接口设备全兼容｜硅胶绳套便携设计",
+    "url": "https://cuktech.com.cn/products/ctl301.html",
+    "buyUrl": "https://item.jd.com/100290858239.html?pcdk=hJ8E3CTLQdxyK3B-70Rad9u4XXRDfhTYz24EuaW_wAY=.M8AW.sbc1",
+    "img": "/images/products/56de9cae11f2ebee87c9ab331857a093.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to Lightning",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "C to Lightning / MFi",
+    "formFactor": "随身小配件",
+    "protocols": [
+      "Apple MFi"
+    ],
+    "features": [],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-07",
+    "launchYear": "2026年",
+    "refPrice": 69,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ctc615w-ctl301",
+    "name": "CP编织6A彩虹线苹果转接头套装",
+    "tagline": "Lightning/Type-C设备全兼容｜240W MAX大功率快充｜苹果MFi认证",
+    "url": "https://cuktech.com.cn/products/ctc615w-ctl301.html",
+    "buyUrl": "https://item.jd.com/100397330400.html?pcdk=_upet2ZlpUEjVU-sK5QEkJqI3K7n6_TwbI2VavODQZY=.M8AW.sbc1",
+    "img": "/images/products/bd9d7bbaf1a5486d4b7ccd993248eeee.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to Lightning",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "C to Lightning / MFi",
+    "formFactor": "随身小配件",
+    "protocols": [
+      "PD3.1",
+      "Apple MFi"
+    ],
+    "features": [],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-07",
+    "launchYear": "2026年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "c2c615u",
+    "name": "10号一分二智转线Ultra",
+    "tagline": "0.96英寸多功能TFT彩屏｜已接入米家APP｜AVS动态快充60W MAX",
+    "url": "https://cuktech.com.cn/products/c2c615u.html",
+    "buyUrl": "https://item.jd.com/100397338240.html",
+    "img": "/images/products/bfa7c588079840799f897886f8e0a63b.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "数字系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 60,
+    "powerTier": "快充线材 (60W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "万象屏 / 数显",
+      "米家APP智控",
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-09",
+    "launchYear": "2026年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "cmc615u",
+    "name": "磁吸硅胶织纹线（1.5m）",
+    "tagline": "6A 240W MAX大功率快充｜真液态硅胶一擦即净｜磁吸收纳设计",
+    "url": "https://cuktech.com.cn/products/cmc615u.html",
+    "buyUrl": "https://item.jd.com/10239407610276.html",
+    "img": "/images/products/cbd4818370d4a974fc87d98676644c49.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 49,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc315p",
+    "name": "3A 编织快充线（1.5m）",
+    "tagline": "支持iPhone 15/16 全系｜3A大电流快充｜双色尼龙编织",
+    "url": "https://cuktech.com.cn/products/ctc315p.html",
+    "buyUrl": "https://item.jd.com/100070105926.html?pcdk=1Sc73g5OKEVQ2IiCYbQuPjONjiA63koyWzeNpxp32MQ=.M8AW.sbc1",
+    "img": "/images/products/22f1e110a24e34635c09d180e88341de.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 60,
+    "powerTier": "快充线材 (60W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "c2c615",
+    "name": "10号一分二智转线Plus",
+    "tagline": "自研ADC协议转换｜旧充电器秒变多协议快充｜支持140W MAX大功率",
+    "url": "https://cuktech.com.cn/products/c2c615.html",
+    "buyUrl": "https://item.jd.com/100249291287.html?pcdk=ScsksTXwV7dgjHFiaxJrmaRY0FGd_Gt0P-6Cbvcj1TM=.M8AW.sbc1",
+    "img": "/images/products/70a4771e31879f64adfe123e8f17386e.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "数字系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 140,
+    "powerTier": "快充线材 (140W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-03",
+    "launchYear": "2026年",
+    "refPrice": 89,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "c2c515",
+    "name": "10号电能线（一拖二）",
+    "tagline": "首发自研ADC协议转换｜普通充电器秒变小米快充｜支持100W MAX大功率",
+    "url": "https://cuktech.com.cn/products/c2c515.html",
+    "buyUrl": "https://item.jd.com/100142028037.html?pcdk=2fca0bKAQR_G6DeT8pLrCQjLl5EauguhzW21v2NRh20=.M8AW.sbc1",
+    "img": "/images/products/7431a14613ba2fd6b22824283a8666fb.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "数字系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "10号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "快充线材 (100W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "ADC协议转换/2.0"
+    ],
+    "scenarios": [
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025-02",
+    "launchYear": "2025年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ctc615s",
+    "name": "CP编织快充6A线",
+    "tagline": "约15cm超短线 磁吸端口设计｜240W MAX超大功率｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ctc615s.html",
+    "buyUrl": "https://item.jd.com/100185105547.html?pcdk=b2Cbib2baflKU6Vjkl0f8EnqpkEATrvzKQdIsc72xPw0n65wKcNNRM8JGwMHdviQ.rQ4a.tlbT",
+    "img": "/images/products/7182245beeda2b83b6aaef223ed9772a.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 29,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc615p-620p",
+    "name": "6号编织数显电能线（OLED版）",
+    "tagline": "超低功耗OLED显示屏｜240W MAX超大功率｜48锭耐用编织工艺",
+    "url": "https://cuktech.com.cn/products/ctc615p-620p.html",
+    "buyUrl": "https://item.jd.com/100185105545.html?pcdk=Ydn6j3wZSc1NW-nU6nUlGnvy8D_7iY7EkxTnQXOYE6M=.M8AW.sbc1",
+    "img": "/images/products/7a11e2a92cfb83779de4f07753125ad6.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "数字系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 79,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ctc620s",
+    "name": "CP挂绳式编织6A线",
+    "tagline": "快充线/挂绳 二合一｜240W MAX大功率｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ctc620s.html",
+    "buyUrl": "https://item.jd.com/100359555506.html?pcdk=-vtqPayb9qFrRuk2wODODjSilHnjzAc1b0C6_O1KSew=.M8AW.sbc1",
+    "img": "/images/products/a60b6e45935134f7848e28fe24618777.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 39,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc615u",
+    "name": "亲肤硅胶编织线（1.5m）",
+    "tagline": "真液态硅胶 亲肤手感｜48锭编织 强韧耐用｜240W MAX大功率",
+    "url": "https://cuktech.com.cn/products/ctc615u.html",
+    "buyUrl": "https://item.jd.com/100290549703.html?pcdk=zUjq38dWOqqriA5q5eZuDMpqFjuGcsCFMMjTj_xb1_w=.M8AW.sbc1",
+    "img": "/images/products/6daaca7792359227f11a721756c32b97.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 39.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "klc5499",
+    "name": "100W快充数据线（1m）",
+    "tagline": "100W MAX 大功率｜充电、数据传输二合一｜兼容多种主流协议",
+    "url": "https://cuktech.com.cn/products/klc5499.html",
+    "buyUrl": "https://item.jd.com/100046877716.html?pcdk=YlAZNdGVHsDx-r2EVHNShttps://item.jd.com/100046877716.html?pcdk=YlAZNdGVHsDx-r2EVHNSsKA4lOx8jBmYWvD5F1uAiGKGYCrpemkJAaqTS7g7bIY3.rQ4a.tlbTsKA4lOx8jBmYWvD5F1uAiGKGYCrpemkJAaqTS7g7bIY3.rQ4a.tlbT",
+    "img": "/images/products/44403170228d1513766bb971a3099099.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "数字系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "通用配件",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "快充线材 (100W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2023",
+    "launchYear": "2023年及更早",
+    "refPrice": 19.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc615w",
+    "name": "CP编织6A彩虹线（1.5m）",
+    "tagline": "240W MAX 大功率｜6A大电流｜48锭致密编织",
+    "url": "https://cuktech.com.cn/products/ctc615w.html",
+    "buyUrl": "https://item.jd.com/100369274126.html?pcdk=vMygISPvgFDMdNsZsV2JrzL6SE4-GJyVfgB0zY5xeu8=.M8AW.sbc1",
+    "img": "/images/products/07637651e252a215690ae05fbabc2427.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025",
+    "launchYear": "2025年",
+    "refPrice": 29.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "cmc615p",
+    "name": "6号编织数显电能线（磁吸OLED版）",
+    "tagline": "超低功耗OLED显示屏｜240W MAX超大功率｜48锭编织 磁吸收纳",
+    "url": "https://cuktech.com.cn/products/cmc615p.html",
+    "buyUrl": "https://item.jd.com/10208111405513.html?pcdk=AbitKCAuR4rYaKIOgA8OTGpTE6csedvq44LgyxP-DB4=.M8AW.sbc1",
+    "img": "/images/products/bee57d17f77a5d76a496bfca3d36e26a.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025-06",
+    "launchYear": "2025年",
+    "refPrice": 89,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ctc615n",
+    "name": "240W 快充数据线（1.5m）",
+    "tagline": "支持PD3.1240W MAX｜120W MAX澎湃秒充｜充电、传输数据二合一",
+    "url": "https://cuktech.com.cn/products/ctc615n.html",
+    "buyUrl": "https://item.jd.com/100091522731.html?pcdk=A2-Tvt29gdDuo5zHFPBh5q27fvLy0x5iGut3Es2ti6c5M1i80VHV7Mv-pTc061VZ.rQ4a.tlbT&amp;spmTag=YTAyMTkuYjAwMjM1Ni5jMDAwMDcyMTAua2V5d29yZF9lbnRlciU0MDE3ODYwODM1ODU1ODQlMjMxNzcxOTE3OTA1NjgzMTAwMzEyNjk5NyUyMzc3NTc0NzEzMiUyQ2EwMj",
+    "img": "/images/products/df4fe9c0d677541951b341666594880f.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "小米澎湃生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": 39,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc515p",
+    "name": "240W 编织快充数据线（1.5m）",
+    "tagline": "240W MAX 大功率｜致密编织 颜值在线｜20000+次无损弯折",
+    "url": "https://cuktech.com.cn/products/ctc515p.html",
+    "buyUrl": "https://item.jd.com/100111001883.html?pcdk=0rqedHIm1ZBQqBBfue-0lVamSLyZEPCH8K2AoFV9fB8=.M8AW.sbc1",
+    "img": "/images/products/752dc255ae406ede2121c8753617fef5.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": 39,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc515n",
+    "name": "100W快充数据线（1.5m）",
+    "tagline": "100W MAX 大功率｜充电、数据传输二合一｜兼容多种主流协议",
+    "url": "https://cuktech.com.cn/products/ctc515n.html",
+    "buyUrl": "https://item.jd.com/100098498001.html?pcdk=zAFa4MNSoZLuYYAxIJT76y8F7k2s_IWC4ALybm0xcc0=.M8AW.sbc1",
+    "img": "/images/products/c862b9681e38c83241d5e7821dafc796.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "快充线材 (100W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "日常全能补能"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2023",
+    "launchYear": "2023年及更早",
+    "refPrice": 24.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "cmc615",
+    "name": "240W 磁吸编织快充线CP（1.5m）",
+    "tagline": "240W MAX 大功率｜磁吸收纳设计｜E-Marker 智能芯片",
+    "url": "https://cuktech.com.cn/products/cmc615.html",
+    "buyUrl": "https://item.jd.com/100119008511.html",
+    "img": "/images/products/c912d3e8ddc030bb2fccbd05fe938f39.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024-09",
+    "launchYear": "2024年",
+    "refPrice": 59,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "cmc610",
+    "name": "240W 磁吸编织快充线CP（1m）",
+    "tagline": "240W MAX 大功率｜磁吸收纳设计｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/cmc610.html",
+    "buyUrl": "https://item.jd.com/100142822868.html?pcdk=3GeXQU9Xk6Ou62YcB2uGm_xNNNGqT1xIetZqtKr4lbpPX3CLcRpuyEUgi8gD5OgK.rQ4a.tlbT",
+    "img": "/images/products/c912d3e8ddc030bb2fccbd05fe938f39.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "磁吸无线充"
+    ],
+    "scenarios": [
+      "小米澎湃生态",
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024-09",
+    "launchYear": "2024年",
+    "refPrice": 49,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "ctc305n",
+    "name": "3A 快充数据线（0.5m）",
+    "tagline": "支持iPhone 15/16 全系｜3A大电流快充｜充电、数据传输二合一",
+    "url": "https://cuktech.com.cn/products/ctc305n.html",
+    "buyUrl": "https://item.jd.com/10213534895607.html?pcdk=snNbC5NXnIVavDOdPUjQmDBs91FHZafAf-5mEXZ8EQ8Tec8G-TxSY6IQPFVkrTpH.rQ4a.tlbT&amp;spmTag=YTAyMTkuYjAwMjM1Ni5jMDAwMDcyMTAua2V5d29yZF9lbnRlciU0MDE3ODYwODM1ODU1ODQlMjMxNzcxOTE3OTA1NjgzMTAwMzEyNjk5NyUyMzc3NTc0NzEzMiUyQ2Ew",
+    "img": "/images/products/c7779be1eda52f70251a46fb87079bb0.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 60,
+    "powerTier": "快充线材 (60W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "ctc315n",
+    "name": "3A 快充数据线（1.5m）",
+    "tagline": "支持iPhone 15/16 全系｜3A大电流快充｜充电、数据传输二合一",
+    "url": "https://cuktech.com.cn/products/ctc315n.html",
+    "buyUrl": "https://item.jd.com/100112081390.html?pcdk=ny9Eq-caL4cyVL4e7zLXK3R60HMliHBW4dbAobLXyW0503gTENH4e4v5KP2000W-.rQ4a.tlbT",
+    "img": "/images/products/58b6ef38edf9ddb5589ef9e2ca589c71.webp",
+    "colors": [],
+    "mainCategory": "数据线&配件",
+    "baseCategory": "数据线&配件",
+    "series": "CP系列",
+    "officialSubcat": "C to C",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 60,
+    "powerTier": "快充线材 (60W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [],
+    "features": [
+      "充宝二合一"
+    ],
+    "scenarios": [
+      "苹果全家桶生态"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": null,
+    "priceTier": "暂无参考价"
+  },
+  {
+    "slug": "bf01",
+    "name": "CP户外风扇",
+    "tagline": "3档可调节风速｜38000转高速三相无刷电机｜31415mm²超大风面",
+    "url": "https://cuktech.com.cn/products/bf01.html",
+    "buyUrl": "https://item.jd.com/100252822015.html?pcdk=PV7lk4wWg9ezNhf3dmYxHS-pQCJuOtd7IgNRQpXpFX4=.M8AW.sbc1",
+    "img": "/images/products/d895e90dd3a26436caa1425a423abb6c.webp",
+    "colors": [],
+    "mainCategory": "高速风扇",
+    "baseCategory": "高速风扇",
+    "series": "CP系列",
+    "officialSubcat": "手持风扇",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Power-Pin / Type-C供电",
+    "formFactor": "高速便携/模块风扇",
+    "protocols": [],
+    "features": [],
+    "scenarios": [
+      "户外露营/消暑"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2025-05",
+    "launchYear": "2025年",
+    "refPrice": 69,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "bf02-2-1",
+    "name": "CP模块风扇Plus「夹式延长线套装」",
+    "tagline": "夹/立两用｜3档+BOOST档超频送风｜模块化可拓展设计",
+    "url": "https://cuktech.com.cn/products/bf02-2-1.html",
+    "buyUrl": "https://item.jd.com/10232389793578.html?pcdk=50NPH5ViALoiJDfzMa0bk3ZZqkwWDs7fGIoq6kF6jLuM5m0y47GUbp_6uCWXsEK0.3z6a.aI3x&amp;spmTag=YTAyNDAuYjAwMjQ5My5jMDAwMDQwMjcuNCUyM3NrdV9jYXJkJTQwMTc4NzAzODYzNDQ0MyUyMzE3ODY5NDg0NzMzMDUxNTg1NDg2MTc4JTIzNjIxNzA3Mzcw",
+    "img": "/images/products/6e6f5c9a25fa32c0bd4e9712e9748060.webp",
+    "colors": [],
+    "mainCategory": "高速风扇",
+    "baseCategory": "高速风扇",
+    "series": "CP系列",
+    "officialSubcat": "模块风扇",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Power-Pin / Type-C供电",
+    "formFactor": "高速便携/模块风扇",
+    "protocols": [],
+    "features": [
+      "Power-Pin模块化"
+    ],
+    "scenarios": [
+      "户外露营/消暑"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-05",
+    "launchYear": "2026年",
+    "refPrice": 109,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "bf02",
+    "name": "CP模块风扇Plus「移动电源供电套装」",
+    "tagline": "风扇、充电宝二合一｜模块化可拓展设计｜约37h超长续航",
+    "url": "https://cuktech.com.cn/products/bf02.html",
+    "buyUrl": "https://item.jd.com/100266608343.html?pcdk=HiWe2oolPqrrgbIxs9vxsecq78pPs5eMYwEuWTkhQZA=.M8AW.sbc1",
+    "img": "/images/products/c7a833605f3583b7c639037533de8cd4.webp",
+    "colors": [],
+    "mainCategory": "高速风扇",
+    "baseCategory": "高速风扇",
+    "series": "CP系列",
+    "officialSubcat": "模块风扇",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Power-Pin / Type-C供电",
+    "formFactor": "高速便携/模块风扇",
+    "protocols": [],
+    "features": [
+      "充宝二合一",
+      "Power-Pin模块化"
+    ],
+    "scenarios": [
+      "户外露营/消暑"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-05",
+    "launchYear": "2026年",
+    "refPrice": 179,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "bf03",
+    "name": "CP桌面模块风扇",
+    "tagline": "轻音低噪 自然好风感｜全新自研Power-Pin模块化设计｜有线/无线 双供电模式",
+    "url": "https://cuktech.com.cn/products/bf03.html",
+    "buyUrl": "https://item.jd.com/100374878342.html?pcdk=mwEpJCrKysVKiIYq2wfyCXkl8QM508YbcMnoNtb4OJY=.M8AW.sbc1",
+    "img": "/images/products/d2146256894d5a8d7bc522d7da54fe5a.webp",
+    "colors": [],
+    "mainCategory": "高速风扇",
+    "baseCategory": "高速风扇",
+    "series": "CP系列",
+    "officialSubcat": "桌面风扇",
+    "numberFamily": "CP家族",
+    "edition": "标准版",
+    "maxPowerW": 0,
+    "powerTier": "风扇/电池/灯具配件",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Power-Pin / Type-C供电",
+    "formFactor": "高速便携/模块风扇",
+    "protocols": [],
+    "features": [
+      "磁吸无线充",
+      "Power-Pin模块化"
+    ],
+    "scenarios": [
+      "桌面多设备中枢",
+      "户外露营/消暑"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-06",
+    "launchYear": "2026年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ad1203pny",
+    "name": "10号充电器Mini新年版",
+    "tagline": "对比常规充电器缩小约38%｜ADC 2.1全时动态功率分配｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ad1203pny.html",
+    "buyUrl": "",
+    "img": "/images/products/992662e8cc79599981e76816507b4165.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "新年限定",
+    "officialSubcat": "2026新年版",
+    "numberFamily": "10号家族",
+    "edition": "2026新年版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "ADC协议转换/2.0",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "44.5*39*60mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "44.5*39*60mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-01",
+    "launchYear": "2026年",
+    "refPrice": 179,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb100pny",
+    "name": "10号电能棒新年版",
+    "tagline": "多口150W MAX大功率｜单口120W MAX快充｜ADC2.0自适应快充",
+    "url": "https://cuktech.com.cn/products/pb100pny.html",
+    "buyUrl": "",
+    "img": "/images/products/8e664a589fc11a9219bd1955e958e6e4.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "新年限定",
+    "officialSubcat": "2024新年版",
+    "numberFamily": "10号家族",
+    "edition": "2024新年版",
+    "maxPowerW": 150,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "ADC协议转换/2.0",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*1｜USB-A*1",
+    "inputPower": "90W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "143*45*33.4mm",
+    "weight": "约287.5g",
+    "weightG": 287.5,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "143*45*33.4mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约287.5g"
+      }
+    ],
+    "launchDate": "2024-01",
+    "launchYear": "2024年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad902s-st",
+    "name": "6号氮化镓电能卡片Air 太空系列联名版",
+    "tagline": "纤薄便携 无感随行｜90W MAX高速充能｜ADC2.0 多品牌机型快充",
+    "url": "https://cuktech.com.cn/products/ad902s-st.html",
+    "buyUrl": "https://item.jd.com/100415187132.html?pcdk=Xqi8PKY2ESEuA5XjgVONxAtir53qLuZ_yuDTCxzSfnrmxeqoMHCrVHEl33cUi8I5.rQ4a.tlbT",
+    "img": "/images/products/f90d49822ad4262f8618a55216a179ac.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "6号家族",
+    "edition": "太空系列联名",
+    "maxPowerW": 90,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "ADC协议转换/2.0",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "90W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、UFCS、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-09",
+    "launchYear": "2026年",
+    "refPrice": 129,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad653u-st",
+    "name": "6号屏显充Ultra（套装版）",
+    "tagline": "智能识别iPhone15-17｜OPC放心充2.0｜100W MAX大功率",
+    "url": "https://cuktech.com.cn/products/ad653u-st.html",
+    "buyUrl": "https://item.jd.com/100436819238.html?pcdk=gUC4h-zyYpgq-qJpEK9QBKiND2Sx0IxEYatYFG-zV8o%3D.M8AW.sbc1",
+    "img": "/images/products/df15fc862329d6520bdc34027078e82b.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "6号家族",
+    "edition": "标准版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0"
+    ],
+    "features": [
+      "万象屏 / 数显"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "苹果全家桶生态",
+      "硬核联名收藏"
+    ],
+    "screen": "0.96英寸",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "100W MAX",
+    "dimensions": "36.5*47.5*64mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "0.96英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、AVS、QC3.0、UFCS、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "36.5*47.5*64mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-11",
+    "launchYear": "2026年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ctc615u-st",
+    "name": "亲肤硅胶编织线 太空系列联名版",
+    "tagline": "真液态硅胶 亲肤手感｜48锭编织 强韧耐用｜240W MAX大功率",
+    "url": "https://cuktech.com.cn/products/ctc615u-st.html",
+    "buyUrl": "https://item.jd.com/10238412576913.html?pcdk=AOS1ukPKGJvet5koAWrcLSkzu8PaHOKOBiXv2Qn73iBMevT5MCeVBMWvI7zSwyBS.3z6a.aI3x&amp;spmTag=YTAyNDAuYjAwMjQ5My5jMDAwMDQwMjcuMSUyM3NrdV9jYXJkJTQwMTc5NTUxMjQzOTM2NSUyMzE3NzE5MTc5MDU2ODMxMDAzMTI2OTk3JTIzODQ2ODI0ODE0",
+    "img": "/images/products/e17a32cac58c2d389d089627e350f2c9.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "数据线&配件",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "通用配件",
+    "edition": "太空系列联名",
+    "maxPowerW": 240,
+    "powerTier": "快充线材 (240W)",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "Type-C to Type-C",
+    "formFactor": "快充/智转数据线",
+    "protocols": [
+      "PD3.1"
+    ],
+    "features": [
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "",
+    "inputPower": "",
+    "outputPower": "",
+    "dimensions": "",
+    "weight": "",
+    "weightG": null,
+    "params": [],
+    "launchDate": "2026-11",
+    "launchYear": "2026年",
+    "refPrice": 39.9,
+    "priceTier": "≤50元 线材与小配件"
+  },
+  {
+    "slug": "pb200n-st",
+    "name": "CP25电能块（自带线）太空系列联名版",
+    "tagline": "大容量 智能数显｜55W MAX 疾速快充｜自带双向快充线",
+    "url": "https://cuktech.com.cn/products/pb200n-st.html",
+    "buyUrl": "https://item.jd.com/100334288101.html?pcdk=9njMFlMBxLpEhWsFz7hOb9bJtMkeFg-OHvrV_60USak%3D.M8AW.sbc1",
+    "img": "/images/products/639d971f60b87f3f9fe9bd5e749709a9.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "CP家族",
+    "edition": "太空系列联名",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "40W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "162*72*29.6mm",
+    "weight": "约501g",
+    "weightG": 501.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、FCP、SCP、AFC"
+      },
+      {
+        "name": "输入功率",
+        "value": "40W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "162*72*29.6mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约501g"
+      }
+    ],
+    "launchDate": "2026-11",
+    "launchYear": "2026年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad1204uny",
+    "name": "10号充电器Ultra新年版",
+    "tagline": "可接入米家APP｜1.57英寸万象屏｜4重快充策略组合",
+    "url": "https://cuktech.com.cn/products/ad1204uny.html",
+    "buyUrl": "",
+    "img": "/images/products/b882541970d1a2e3283de9bbfce563e0.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "新年限定",
+    "officialSubcat": "2026新年版",
+    "numberFamily": "10号家族",
+    "edition": "2026新年版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "单口/常规多口",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "米家APP智控",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "1.57英寸",
+    "portsText": "Type-C*3+USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "67*76*33mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "1.57英寸"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*3+USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "67*76*33mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-01",
+    "launchYear": "2026年",
+    "refPrice": 199,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad652sny",
+    "name": "6号氮化镓电能卡片新年版",
+    "tagline": "65W MAX小米澎湃秒充｜对比常规65W缩小41%｜多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ad652sny.html",
+    "buyUrl": "",
+    "img": "/images/products/b181317a46090ed3357d5fd1ef6b5c59.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "新年限定",
+    "officialSubcat": "2026新年版",
+    "numberFamily": "6号家族",
+    "edition": "2026新年版",
+    "maxPowerW": 65,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-01",
+    "launchYear": "2026年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "pb150sny",
+    "name": "15号移动电源Air新年版2026",
+    "tagline": "创新GaN技术｜新一代硅碳负极电池｜90W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/pb150sny.html",
+    "buyUrl": "",
+    "img": "/images/products/0d3934acf78293082424478474e5e560.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "新年限定",
+    "officialSubcat": "新年限定",
+    "numberFamily": "15号家族",
+    "edition": "2026新年版",
+    "maxPowerW": 100,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 15000,
+    "capacityWh": 54.5,
+    "capacityTier": "15000mAh 均衡",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "氮化镓 GaN",
+      "硅碳负极电芯",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "65W MAX",
+    "outputPower": "100W MAX",
+    "dimensions": "132.1*72*21mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "15000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、 UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "132.1*72*21mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2026-01",
+    "launchYear": "2026年",
+    "refPrice": 249,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "ad652sny-2025",
+    "name": "6号氮化镓电能卡片新年版",
+    "tagline": "65W MAX小米澎湃秒充｜对比常规65W缩小41%｜多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ad652sny-2025.html",
+    "buyUrl": "",
+    "img": "/images/products/1a076db31c38096273e45e5777e8e654.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "新年限定",
+    "officialSubcat": "2025新年版",
+    "numberFamily": "6号家族",
+    "edition": "2025新年版",
+    "maxPowerW": 65,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "pb150p-ny",
+    "name": "10号电能棒Plus新年版",
+    "tagline": "120W MAX澎湃秒充｜100W MAX自充｜ADC2.0自适应快充",
+    "url": "https://cuktech.com.cn/products/pb150p-ny.html",
+    "buyUrl": "",
+    "img": "/images/products/c6736067896f53e7e8a77c08ea5386a2.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "新年限定",
+    "officialSubcat": "2025新年版",
+    "numberFamily": "10号家族",
+    "edition": "2025新年版",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 15000,
+    "capacityWh": 54.5,
+    "capacityTier": "15000mAh 均衡",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "ADC协议转换/2.0",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "100W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "153.7*34.8*51mm",
+    "weight": "约345g",
+    "weightG": 345.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "15000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "100W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "153.7*34.8*51mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约345g"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": 229,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "pb1055-st",
+    "name": "10号电能棒Mini三体版",
+    "tagline": "55W MAX疾速闪充｜可拆卸式自带线设计｜mini体积自在随行",
+    "url": "https://cuktech.com.cn/products/pb1055-st.html",
+    "buyUrl": "",
+    "img": "/images/products/a11056dc714df67058b11f117e2c3c2c.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "10号家族",
+    "edition": "三体联名",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "自带线 / 伸缩线",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "自带线 / 伸缩线",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "55W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "90.3*50.46*33mm",
+    "weight": "约217.5g",
+    "weightG": 217.5,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "90.3*50.46*33mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约217.5g"
+      }
+    ],
+    "launchDate": "2025-11",
+    "launchYear": "2025年",
+    "refPrice": 179,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "ad1203p-st",
+    "name": "10号氮化镓充电器Mini三体版",
+    "tagline": "对比常规充电器缩小约38%｜ADC 2.1全时动态功率分配｜120W MAX澎湃秒充",
+    "url": "https://cuktech.com.cn/products/ad1203p-st.html",
+    "buyUrl": "",
+    "img": "/images/products/c1dc402a95ca1c8bd766c0fbbeaf6658.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "10号家族",
+    "edition": "三体联名",
+    "maxPowerW": 120,
+    "powerTier": "90W–120W 澎湃高功",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "GaN 多口充电头",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "ADC协议转换/2.0",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "",
+    "outputPower": "120W MAX",
+    "dimensions": "44.5*39*60mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP、SCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "44.5*39*60mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2025-08",
+    "launchYear": "2025年",
+    "refPrice": 219,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "pb200uny",
+    "name": "15号电能柱Ultra新年版",
+    "tagline": "双口 165W MAX 狂暴自充｜多口210W MAX 超级输出｜1.3英寸 TFT万象屏",
+    "url": "https://cuktech.com.cn/products/pb200uny.html",
+    "buyUrl": "",
+    "img": "/images/products/565759f08a3a63a3a723e50101985192.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "新年限定",
+    "officialSubcat": "2025新年版",
+    "numberFamily": "15号家族",
+    "edition": "2025新年版",
+    "maxPowerW": 210,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 20000,
+    "capacityWh": 72.6,
+    "capacityTier": "20000mAh 长续航",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "多口快充 (2C1A / 3C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.1",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "差旅登机长续航",
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*2｜USB-A*1",
+    "inputPower": "140W MAX",
+    "outputPower": "210W MAX",
+    "dimensions": "152*44.5*58.1mm",
+    "weight": "约590g",
+    "weightG": 590.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "20000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.1、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、SCP、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "140W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "210W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "152*44.5*58.1mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约590g"
+      }
+    ],
+    "launchDate": "2025-01",
+    "launchYear": "2025年",
+    "refPrice": 399,
+    "priceTier": "201–400元 旗舰大功率"
+  },
+  {
+    "slug": "ad652s-st",
+    "name": "6号氮化镓电能卡片三体版",
+    "tagline": "65W MAX小米澎湃秒充｜对比常规65W缩小41%｜多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ad652s-st.html",
+    "buyUrl": "",
+    "img": "/images/products/62a81cefd9ae6a9bfcb6754cab1515a0.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "6号家族",
+    "edition": "三体联名",
+    "maxPowerW": 65,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2024",
+    "launchYear": "2024年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "ac65b2-ny",
+    "name": "6号氮化镓电能卡片新年版",
+    "tagline": "65W MAX小米澎湃秒充｜对比常规65W缩小41%｜多口插拔不断连",
+    "url": "https://cuktech.com.cn/products/ac65b2-ny.html",
+    "buyUrl": "",
+    "img": "/images/products/4d6a96fe40fcc2edd48ef2b960ac6d97.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "充电器",
+    "series": "新年限定",
+    "officialSubcat": "2024新年版",
+    "numberFamily": "6号家族",
+    "edition": "2024新年版",
+    "maxPowerW": 65,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 0,
+    "capacityWh": 0,
+    "capacityTier": "无内置电池",
+    "boarding": "无电池 (畅行无阻)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "超薄氮化镓卡片",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "氮化镓 GaN",
+      "新年限定版"
+    ],
+    "scenarios": [
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "",
+    "portsText": "Type-C*2",
+    "inputPower": "",
+    "outputPower": "65W MAX",
+    "dimensions": "77.3*42*14.3mm",
+    "weight": "",
+    "weightG": null,
+    "params": [
+      {
+        "name": "屏幕尺寸",
+        "value": "/"
+      },
+      {
+        "name": "单口功率",
+        "value": "65W MAX"
+      },
+      {
+        "name": "支持电压",
+        "value": "100-240V"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、QC3.0、AFC、FCP、SCP、PPS、小米澎湃秒充、DCP"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "77.3*42*14.3mm"
+      },
+      {
+        "name": "内置电池",
+        "value": "/"
+      }
+    ],
+    "launchDate": "2024-01",
+    "launchYear": "2024年",
+    "refPrice": 99,
+    "priceTier": "51–100元 甜点入门"
+  },
+  {
+    "slug": "pb062-st",
+    "name": "6号电能块三体版",
+    "tagline": "比银行卡正面缩小21%｜耳机盒大小 收纳无忧｜55W MAX疾速闪充",
+    "url": "https://cuktech.com.cn/products/pb062-st.html",
+    "buyUrl": "",
+    "img": "/images/products/7aee4b620c0b049ee2ec765ba6885b35.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "6号家族",
+    "edition": "三体联名",
+    "maxPowerW": 55,
+    "powerTier": "45W–77W 主流快充",
+    "capacityMah": 6000,
+    "capacityWh": 21.8,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "便携电能块",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "LED数显",
+    "portsText": "Type-C*2",
+    "inputPower": "45W MAX",
+    "outputPower": "55W MAX",
+    "dimensions": "81.3*45*28.95mm",
+    "weight": "约153g",
+    "weightG": 153.0,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "6000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "LED数显"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*2"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充"
+      },
+      {
+        "name": "输入功率",
+        "value": "45W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "55W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "81.3*45*28.95mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约153g"
+      }
+    ],
+    "launchDate": "2024-09",
+    "launchYear": "2024年",
+    "refPrice": 149,
+    "priceTier": "101–200元 主力快充"
+  },
+  {
+    "slug": "pb100pst",
+    "name": "10号电能棒三体版",
+    "tagline": "多口150W MAX大功率｜单口120W MAX快充｜ADC2.0自适应快充",
+    "url": "https://cuktech.com.cn/products/pb100pst.html",
+    "buyUrl": "",
+    "img": "/images/products/6948f5bb1b0af7276ea1038084422de5.webp",
+    "colors": [],
+    "mainCategory": "限定产品",
+    "baseCategory": "移动电源",
+    "series": "三体/太空联名",
+    "officialSubcat": "三体/太空联名",
+    "numberFamily": "10号家族",
+    "edition": "三体联名",
+    "maxPowerW": 150,
+    "powerTier": "134W–210W 旗舰高功",
+    "capacityMah": 10000,
+    "capacityWh": 36.3,
+    "capacityTier": "6000–10000mAh 随身",
+    "boarding": "可直接随身登机 (≤100Wh)",
+    "portType": "双口输出 (2C / 1C1A)",
+    "formFactor": "柱状电能棒/柱",
+    "protocols": [
+      "PD3.0",
+      "PPS",
+      "小米澎湃秒充",
+      "UFCS",
+      "QC3.0",
+      "AFC",
+      "SCP/FCP"
+    ],
+    "features": [
+      "万象屏 / 数显",
+      "ADC协议转换/2.0",
+      "三体/太空联名"
+    ],
+    "scenarios": [
+      "轻装通勤随行",
+      "笔记本满血办公",
+      "小米澎湃生态",
+      "硬核联名收藏"
+    ],
+    "screen": "TFT彩屏",
+    "portsText": "Type-C*1｜USB-A*1",
+    "inputPower": "90W MAX",
+    "outputPower": "120W MAX",
+    "dimensions": "143*45*33.4mm",
+    "weight": "约287.5g",
+    "weightG": 287.5,
+    "params": [
+      {
+        "name": "电池容量",
+        "value": "10000mAh"
+      },
+      {
+        "name": "电量显示方式",
+        "value": "TFT彩屏"
+      },
+      {
+        "name": "接口数量",
+        "value": "Type-C*1｜USB-A*1"
+      },
+      {
+        "name": "兼容协议",
+        "value": "PD3.0、PPS、小米澎湃秒充、UFCS、QC3.0、AFC、FCP"
+      },
+      {
+        "name": "输入功率",
+        "value": "90W MAX"
+      },
+      {
+        "name": "输出功率",
+        "value": "120W MAX"
+      },
+      {
+        "name": "产品尺寸",
+        "value": "143*45*33.4mm"
+      },
+      {
+        "name": "产品重量",
+        "value": "约287.5g"
+      }
+    ],
+    "launchDate": "2024-09",
+    "launchYear": "2024年",
+    "refPrice": 229,
+    "priceTier": "201–400元 旗舰大功率"
+  }
+]
